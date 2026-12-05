@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Same look as the "SK" badge in the nav bar: cyan box, thick black border, hard shadow. -->
+  <rect x="7" y="7" width="54" height="54" rx="10" fill="#000"/>
+  <rect x="3" y="3" width="54" height="54" rx="10" fill="#66d9ef" stroke="#000" stroke-width="4"/>
+  <text x="30" y="40.5" text-anchor="middle" font-family="'Arial Black', 'Segoe UI Black', Arial, Helvetica, sans-serif" font-size="26" font-weight="900" letter-spacing="-0.5" fill="#000">SK</text>
+</svg>

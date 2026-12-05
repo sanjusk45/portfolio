@@ -6,6 +6,10 @@
     <title>Sanjaikumar A | Full-Stack & Python Developer</title>
     <meta name="description" content="Full-Stack Developer at NovalisInfotech building real-time Web and Mobile applications with Python, FastAPI, React, and PostgreSQL. Hands-on experience in Django, Node.js, and REST API development. Based in Chennai, India.">
     <meta name="author" content="Sanjaikumar A">
+    <!-- Favicon: the "SK" badge from the nav bar -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
     <!-- Preconnect -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,9 +17,9 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="neo-styles.css">
+    <link rel="stylesheet" href="neo-styles.css?v=20261205b">
     <link rel="stylesheet" href="experience.css">
-    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="mobile.css?v=20261205b">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
@@ -149,7 +153,7 @@
                             <span class="coffee-arrow-text">Hire me!</span>
                             <img src="arrow.png" alt="arrow" class="coffee-arrow-img" width="140" height="140">
                         </div>
-                        <a href="mailto:sachinsanjai545@gmail.com" target="_blank" class="btn-coffee">
+                        <a href="mailto:sachinsanjai545@gmail.com?subject=Hiring%20enquiry%20for%20Sanjaikumar%20A&amp;body=Hi%20Sanjaikumar%2C%0D%0A%0D%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20an%20opportunity.%0D%0A%0D%0ACompany%3A%20%0D%0ARole%3A%20%0D%0ALocation%20%2F%20Remote%3A%20%0D%0A%0D%0AThanks%2C%0D%0A" class="btn-coffee" aria-label="Hire me: email sachinsanjai545@gmail.com" title="Hire me: sachinsanjai545@gmail.com">
                             <img src="caffe-icon.gif" alt="Coffee" class="coffee-icon-img" width="52" height="52">
                         </a>
                     </div>
@@ -638,7 +642,51 @@
             <h2 class="section-title">PROJECTS</h2>
             <div class="projects-grid">
 
-                <!-- Project 1: Stock Market -->
+                <!-- Project 1: IsaiAlai (spotlight, full width) -->
+                <article class="project-card project-spotlight" data-aos="fade-up">
+                    <div class="spotlight-main">
+                        <div class="project-card-header">
+                            <div class="spotlight-brand">
+                                <img src="isaialai-icon.png" alt="IsaiAlai app icon" class="spotlight-icon" width="64" height="64" loading="lazy">
+                                <div>
+                                    <span class="spotlight-badge"><i class="fas fa-circle"></i> Live · v1.0.1</span>
+                                    <h3 class="project-title spotlight-title">IsaiAlai • இசையலை</h3>
+                                    <p class="spotlight-sub">Tamil music streaming app · Android · iOS · Web</p>
+                                </div>
+                            </div>
+                            <div class="project-number">01</div>
+                        </div>
+                        <p class="project-desc">
+                            A full-stack music streaming platform for Tamil songs: a Flutter app for listeners and a built-in Super Admin studio, powered by a FastAPI + PostgreSQL backend on Render. Streams from JioSaavn and an admin-curated catalog, with live 8D surround audio processed by FFmpeg on the server.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Dart</span>
+                            <span class="project-tag">FastAPI</span>
+                            <span class="project-tag">PostgreSQL</span>
+                            <span class="project-tag">JWT + Refresh</span>
+                            <span class="project-tag">RBAC</span>
+                            <span class="project-tag">Supabase Storage</span>
+                            <span class="project-tag">FFmpeg 8D</span>
+                            <span class="project-tag">Render</span>
+                        </div>
+                        <div class="spotlight-links">
+                            <a href="https://github.com/sanjusk45/IsaiAlai_flutter/releases/latest" target="_blank" rel="noopener" class="spotlight-btn spotlight-btn-primary"><i class="fab fa-android"></i> Download APK</a>
+                            <a href="https://github.com/sanjusk45/IsaiAlai_flutter" target="_blank" rel="noopener" class="spotlight-btn"><i class="fab fa-github"></i> App Code</a>
+                            <a href="https://github.com/sanjusk45/lsaiAlai_service" target="_blank" rel="noopener" class="spotlight-btn"><i class="fas fa-server"></i> Backend Code</a>
+                        </div>
+                    </div>
+                    <div class="project-highlights spotlight-highlights">
+                        <div class="project-highlight-item"><span class="highlight-dot highlight-dot-yellow"></span>Background playback, queue, shuffle, repeat &amp; sleep timer</div>
+                        <div class="project-highlight-item"><span class="highlight-dot highlight-dot-cyan"></span>Live 8D surround audio streamed by the backend</div>
+                        <div class="project-highlight-item"><span class="highlight-dot highlight-dot-green"></span>Super Admin studio: catalog upload, users &amp; roles, reports</div>
+                        <div class="project-highlight-item"><span class="highlight-dot highlight-dot-yellow"></span>JWT access + refresh tokens, login lockout, RBAC</div>
+                        <div class="project-highlight-item"><span class="highlight-dot highlight-dot-cyan"></span>In-app OTA updates from GitHub Releases</div>
+                        <div class="project-highlight-item"><span class="highlight-dot highlight-dot-green"></span>Modular backend: models, schemas, repositories, services, routers</div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Stock Market -->
                 <div class="project-card" data-aos="fade-up">
                     <div class="project-card-header">
                         <div class="project-icon-wrap">
@@ -648,7 +696,7 @@
                                 <circle cx="24" cy="10" r="2.5" fill="#000"/>
                             </svg>
                         </div>
-                        <div class="project-number">01</div>
+                        <div class="project-number">02</div>
                     </div>
                     <h3 class="project-title">Stock Market Strategy Backtesting</h3>
                     <p class="project-desc">
@@ -669,7 +717,7 @@
                     </div>
                 </div>
 
-                <!-- Project 2: Event Management -->
+                <!-- Project 3: Event Management -->
                 <div class="project-card" data-aos="fade-up" data-aos-delay="100">
                     <div class="project-card-header">
                         <div class="project-icon-wrap">
@@ -682,7 +730,7 @@
                                 <rect x="12" y="19" width="5" height="4" rx="1" fill="#000"/>
                             </svg>
                         </div>
-                        <div class="project-number">02</div>
+                        <div class="project-number">03</div>
                     </div>
                     <h3 class="project-title">Event Management & Ticket Booking</h3>
                     <p class="project-desc">
@@ -702,7 +750,7 @@
                     </div>
                 </div>
 
-                <!-- Project 3: E-Commerce -->
+                <!-- Project 4: E-Commerce -->
                 <div class="project-card project-card-featured" data-aos="fade-up" data-aos-delay="200">
                     <div class="project-card-header">
                         <div class="project-icon-wrap">
@@ -713,7 +761,7 @@
                                 <circle cx="25" cy="26" r="2" fill="#000"/>
                             </svg>
                         </div>
-                        <div class="project-number">03</div>
+                        <div class="project-number">04</div>
                     </div>
                     <h3 class="project-title">E-Commerce Product Catalog Management</h3>
                     <p class="project-desc">
